@@ -1,0 +1,157 @@
+{
+ "trials": 20,
+ "results": {
+  "shepp_logan | I0=1e+05": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 31.624148541685674,
+    "PSNR_std": 0.007100160061114835,
+    "SSIM_mean": 0.8646941026754742,
+    "SSIM_std": 0.000308680532702093,
+    "dPSNR_mean": 0.0,
+    "dPSNR_std": 0.0,
+    "dSSIM_mean": 0.0,
+    "dSSIM_std": 0.0,
+    "PSNR_wins": 0,
+    "SSIM_wins": 0
+   },
+   "OQF m=2": {
+    "PSNR_mean": 31.64375191115668,
+    "PSNR_std": 0.005946312794304519,
+    "SSIM_mean": 0.8937064315874496,
+    "SSIM_std": 0.00028499895684070217,
+    "dPSNR_mean": 0.019603369471015597,
+    "dPSNR_std": 0.002571319467944614,
+    "dSSIM_mean": 0.029012328911975464,
+    "dSSIM_std": 9.109272864628132e-05,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   },
+   "OQF m=3": {
+    "PSNR_mean": 31.693309026099676,
+    "PSNR_std": 0.006274047859039942,
+    "SSIM_mean": 0.8742558451412068,
+    "SSIM_std": 0.0002497356717431529,
+    "dPSNR_mean": 0.06916048441401017,
+    "dPSNR_std": 0.002036760407086359,
+    "dSSIM_mean": 0.009561742465732492,
+    "dSSIM_std": 0.000129909192049426,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   }
+  },
+  "shepp_logan | I0=2e+04": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 30.971550155195672,
+    "PSNR_std": 0.01216969304931674,
+    "SSIM_mean": 0.8158508258423562,
+    "SSIM_std": 0.0007281136348526193,
+    "dPSNR_mean": 0.0,
+    "dPSNR_std": 0.0,
+    "dSSIM_mean": 0.0,
+    "dSSIM_std": 0.0,
+    "PSNR_wins": 0,
+    "SSIM_wins": 0
+   },
+   "OQF m=2": {
+    "PSNR_mean": 31.15494643058063,
+    "PSNR_std": 0.013009275315085504,
+    "SSIM_mean": 0.8534375243636321,
+    "SSIM_std": 0.0007098919088524961,
+    "dPSNR_mean": 0.1833962753849571,
+    "dPSNR_std": 0.006042758828685197,
+    "dSSIM_mean": 0.03758669852127606,
+    "dSSIM_std": 0.0003320971818280214,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   },
+   "OQF m=3": {
+    "PSNR_mean": 31.146426837474174,
+    "PSNR_std": 0.013108034012566785,
+    "SSIM_mean": 0.8323715276843441,
+    "SSIM_std": 0.0007241827417117857,
+    "dPSNR_mean": 0.1748766822785001,
+    "dPSNR_std": 0.0055697513628782,
+    "dSSIM_mean": 0.016520701841987888,
+    "dSSIM_std": 0.0003515820198342888,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   }
+  },
+  "concentric_circles | I0=1e+05": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 29.10994268944027,
+    "PSNR_std": 0.011821747277719386,
+    "SSIM_mean": 0.8346244822552231,
+    "SSIM_std": 0.0010862601212451165,
+    "dPSNR_mean": 0.0,
+    "dPSNR_std": 0.0,
+    "dSSIM_mean": 0.0,
+    "dSSIM_std": 0.0,
+    "PSNR_wins": 0,
+    "SSIM_wins": 0
+   },
+   "OQF m=2": {
+    "PSNR_mean": 29.358893843590256,
+    "PSNR_std": 0.009022564166193492,
+    "SSIM_mean": 0.8687366417295477,
+    "SSIM_std": 0.0009631030238769595,
+    "dPSNR_mean": 0.2489511541499791,
+    "dPSNR_std": 0.007377756551228481,
+    "dSSIM_mean": 0.034112159474324485,
+    "dSSIM_std": 0.00044292989311426906,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   },
+   "OQF m=3": {
+    "PSNR_mean": 29.28613364459891,
+    "PSNR_std": 0.009953820634187328,
+    "SSIM_mean": 0.8257930435305679,
+    "SSIM_std": 0.0008454414972191113,
+    "dPSNR_mean": 0.17619095515863564,
+    "dPSNR_std": 0.005817236233534356,
+    "dSSIM_mean": -0.008831438724655315,
+    "dSSIM_std": 0.0004661815938285252,
+    "PSNR_wins": 20,
+    "SSIM_wins": 0
+   }
+  },
+  "concentric_circles | I0=2e+04": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 26.197549555384825,
+    "PSNR_std": 0.026823067105126042,
+    "SSIM_mean": 0.6760275215574748,
+    "SSIM_std": 0.0011041889740947956,
+    "dPSNR_mean": 0.0,
+    "dPSNR_std": 0.0,
+    "dSSIM_mean": 0.0,
+    "dSSIM_std": 0.0,
+    "PSNR_wins": 0,
+    "SSIM_wins": 0
+   },
+   "OQF m=2": {
+    "PSNR_mean": 26.939126132784814,
+    "PSNR_std": 0.023752709821741054,
+    "SSIM_mean": 0.715535308840132,
+    "SSIM_std": 0.0013193305533387638,
+    "dPSNR_mean": 0.7415765773999888,
+    "dPSNR_std": 0.009870336754456241,
+    "dSSIM_mean": 0.03950778728265729,
+    "dSSIM_std": 0.0005138668906651451,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   },
+   "OQF m=3": {
+    "PSNR_mean": 26.69974458999547,
+    "PSNR_std": 0.025297845349324197,
+    "SSIM_mean": 0.6875907244037381,
+    "SSIM_std": 0.0011577393527464224,
+    "dPSNR_mean": 0.5021950346106447,
+    "dPSNR_std": 0.00885612060025084,
+    "dSSIM_mean": 0.011563202846263294,
+    "dSSIM_std": 0.00038480530217604975,
+    "PSNR_wins": 20,
+    "SSIM_wins": 20
+   }
+  }
+ }
+}

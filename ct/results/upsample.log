@@ -1,0 +1,25 @@
+build 6.327375173568726
+shepp_logan | noise-free FFT + linear {'PSNR': 31.8026, 'Emax': 0.3477, 'SSIM': 0.8785, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | noise-free FFT + sinc-up x4 {'PSNR': 30.3724, 'Emax': 0.3711, 'SSIM': 0.8276, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | noise-free OQF m=2 native {'PSNR': 31.7752, 'Emax': 0.3506, 'SSIM': 0.9047, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | noise-free OQF m=2 direct x4 {'PSNR': 31.6083, 'Emax': 0.3422, 'SSIM': 0.8727, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | noise-free OQF m=3 native {'PSNR': 31.8412, 'Emax': 0.3536, 'SSIM': 0.8858, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | noise-free OQF m=3 direct x4 {'PSNR': 29.4984, 'Emax': 0.4113, 'SSIM': 0.7261, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+shepp_logan | I0=2e+04 FFT + linear {'PSNR': 30.9738, 'Emax': 0.3546, 'SSIM': 0.8162, 'PSNR_std': 0.0091, 'Emax_std': 0.0063, 'SSIM_std': 0.0006}
+shepp_logan | I0=2e+04 FFT + sinc-up x4 {'PSNR': 29.2051, 'Emax': 0.3788, 'SSIM': 0.7316, 'PSNR_std': 0.0173, 'Emax_std': 0.0096, 'SSIM_std': 0.0009}
+shepp_logan | I0=2e+04 OQF m=2 native {'PSNR': 31.156, 'Emax': 0.3565, 'SSIM': 0.8538, 'PSNR_std': 0.0112, 'Emax_std': 0.0053, 'SSIM_std': 0.0005}
+shepp_logan | I0=2e+04 OQF m=2 direct x4 {'PSNR': 30.5484, 'Emax': 0.3535, 'SSIM': 0.7933, 'PSNR_std': 0.0116, 'Emax_std': 0.0125, 'SSIM_std': 0.0005}
+shepp_logan | I0=2e+04 OQF m=3 native {'PSNR': 31.1476, 'Emax': 0.3597, 'SSIM': 0.8326, 'PSNR_std': 0.0103, 'Emax_std': 0.0054, 'SSIM_std': 0.0005}
+shepp_logan | I0=2e+04 OQF m=3 direct x4 {'PSNR': 28.7049, 'Emax': 0.4045, 'SSIM': 0.6724, 'PSNR_std': 0.0389, 'Emax_std': 0.0119, 'SSIM_std': 0.0018}
+concentric_circles | noise-free FFT + linear {'PSNR': 30.2851, 'Emax': 0.2497, 'SSIM': 0.9237, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | noise-free FFT + sinc-up x4 {'PSNR': 29.4198, 'Emax': 0.2117, 'SSIM': 0.8469, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | noise-free OQF m=2 native {'PSNR': 30.2447, 'Emax': 0.2528, 'SSIM': 0.9444, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | noise-free OQF m=2 direct x4 {'PSNR': 30.4873, 'Emax': 0.2178, 'SSIM': 0.9132, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | noise-free OQF m=3 native {'PSNR': 30.2637, 'Emax': 0.2433, 'SSIM': 0.8961, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | noise-free OQF m=3 direct x4 {'PSNR': 30.111, 'Emax': 0.2056, 'SSIM': 0.8603, 'PSNR_std': 0.0, 'Emax_std': 0.0, 'SSIM_std': 0.0}
+concentric_circles | I0=2e+04 FFT + linear {'PSNR': 26.2011, 'Emax': 0.3316, 'SSIM': 0.6762, 'PSNR_std': 0.0189, 'Emax_std': 0.0164, 'SSIM_std': 0.0008}
+concentric_circles | I0=2e+04 FFT + sinc-up x4 {'PSNR': 23.8888, 'Emax': 0.334, 'SSIM': 0.5914, 'PSNR_std': 0.0274, 'Emax_std': 0.02, 'SSIM_std': 0.001}
+concentric_circles | I0=2e+04 OQF m=2 native {'PSNR': 26.9365, 'Emax': 0.3227, 'SSIM': 0.7156, 'PSNR_std': 0.0152, 'Emax_std': 0.0179, 'SSIM_std': 0.0011}
+concentric_circles | I0=2e+04 OQF m=2 direct x4 {'PSNR': 25.3845, 'Emax': 0.3194, 'SSIM': 0.641, 'PSNR_std': 0.0194, 'Emax_std': 0.0194, 'SSIM_std': 0.001}
+concentric_circles | I0=2e+04 OQF m=3 native {'PSNR': 26.6979, 'Emax': 0.3184, 'SSIM': 0.6877, 'PSNR_std': 0.0143, 'Emax_std': 0.0187, 'SSIM_std': 0.0007}
+concentric_circles | I0=2e+04 OQF m=3 direct x4 {'PSNR': 24.8333, 'Emax': 0.3215, 'SSIM': 0.6145, 'PSNR_std': 0.0242, 'Emax_std': 0.0248, 'SSIM_std': 0.0011}
