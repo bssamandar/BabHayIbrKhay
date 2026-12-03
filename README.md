@@ -20,7 +20,7 @@ with weights that are optimal in the sense of Sard in $W_2^{(m,m-1)}(0,1)$, $m=1
 | `ct/oqf_weights.py` | Weights for $m=1,2,3$: closed form; robust version with the few scalars in 40-digit arithmetic and the $N+1$ weights in double precision (relative error $\le 1.3\cdot10^{-13}$) | – |
 | `ct/fanbeam.py`, `ct/run_*.py` | Fan-beam FBP with the OQF filter matrix vs FFT Ram–Lak: single runs, 20 Poisson noise realisations, apodized FFT baselines, fine-grid evaluation | Section 9 |
 | `ct/eff_filter.py` | Effective frequency response $|\omega|K_{\omega,m}/h$ vs the response measured from the filter matrices | Fig. 2 |
-| `ct/conebeam.py`, `ct/run_conebeam.py` | Cone-beam FDK with row-wise OQF filtering (3D Shepp–Logan, 128³) | Table 5, Fig. 3 |
+| `ct/conebeam.py`, `ct/run_conebeam.py`, `ct/fig_cone_metrics.py` | Cone-beam FDK with row-wise OQF filtering (3D Shepp–Logan, 128³); figure with PSNR/SSIM/RMSE under each slice | Table 5, Fig. 3 |
 
 `ct/results/` and `compare/` contain the JSON outputs and figures used in the paper. Large image archives (`*.npz`) are not stored; rerun the scripts to produce them.
 
