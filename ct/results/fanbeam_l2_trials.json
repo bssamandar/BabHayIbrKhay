@@ -1,0 +1,357 @@
+{
+ "trials": 20,
+ "results": {
+  "shepp_logan | noise-free": {
+   "FFT Ram-Lak": {
+    "PSNR": 31.802631178850977,
+    "SSIM": 0.8784501800162334
+   },
+   "W2 m=2": {
+    "PSNR": 31.77523240068237,
+    "SSIM": 0.9046987112839738
+   },
+   "L2 m=2": {
+    "PSNR": 31.775233021106587,
+    "SSIM": 0.904698683897868
+   },
+   "W2 m=3": {
+    "PSNR": 31.841183938405887,
+    "SSIM": 0.885821545296108
+   },
+   "L2 m=3": {
+    "PSNR": 31.84118422804241,
+    "SSIM": 0.8858216025075798
+   }
+  },
+  "shepp_logan | I0=1e+05": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 31.624148541685674,
+    "PSNR_std": 0.007100160061114835,
+    "SSIM_mean": 0.8646941026754742,
+    "SSIM_std": 0.000308680532702093,
+    "dPSNR_vs_FFT Ram-Lak": 0.0,
+    "dSSIM_vs_FFT Ram-Lak": 0.0,
+    "PSNRwins_vs_FFT Ram-Lak": 0,
+    "dPSNR_vs_W2 m=2": -0.019603369471015597,
+    "dSSIM_vs_W2 m=2": -0.029012328911975464,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": -0.06916048441401017,
+    "dSSIM_vs_W2 m=3": -0.009561742465732492,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "W2 m=2": {
+    "PSNR_mean": 31.64375191115668,
+    "PSNR_std": 0.005946312794304519,
+    "SSIM_mean": 0.8937064315874496,
+    "SSIM_std": 0.00028499895684070217,
+    "dPSNR_vs_FFT Ram-Lak": 0.019603369471015597,
+    "dSSIM_vs_FFT Ram-Lak": 0.029012328911975464,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.0,
+    "dSSIM_vs_W2 m=2": 0.0,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": -0.04955711494299457,
+    "dSSIM_vs_W2 m=3": 0.019450586446242972,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "L2 m=2": {
+    "PSNR_mean": 31.643752474962305,
+    "PSNR_std": 0.00594631325301642,
+    "SSIM_mean": 0.8937064020030455,
+    "SSIM_std": 0.00028499908321056374,
+    "dPSNR_vs_FFT Ram-Lak": 0.019603933276634324,
+    "dSSIM_vs_FFT Ram-Lak": 0.02901229932757126,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 5.63805618725155e-07,
+    "dSSIM_vs_W2 m=2": -2.9584404204197057e-08,
+    "PSNRwins_vs_W2 m=2": 20,
+    "dPSNR_vs_W2 m=3": -0.04955655113737585,
+    "dSSIM_vs_W2 m=3": 0.019450556861838768,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "W2 m=3": {
+    "PSNR_mean": 31.693309026099676,
+    "PSNR_std": 0.006274047859039942,
+    "SSIM_mean": 0.8742558451412068,
+    "SSIM_std": 0.0002497356717431529,
+    "dPSNR_vs_FFT Ram-Lak": 0.06916048441401017,
+    "dSSIM_vs_FFT Ram-Lak": 0.009561742465732492,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.04955711494299457,
+    "dSSIM_vs_W2 m=2": -0.019450586446242972,
+    "PSNRwins_vs_W2 m=2": 20,
+    "dPSNR_vs_W2 m=3": 0.0,
+    "dSSIM_vs_W2 m=3": 0.0,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "L2 m=3": {
+    "PSNR_mean": 31.693309289278375,
+    "PSNR_std": 0.006274048098423834,
+    "SSIM_mean": 0.8742558997220062,
+    "SSIM_std": 0.0002497357654528801,
+    "dPSNR_vs_FFT Ram-Lak": 0.06916074759269986,
+    "dSSIM_vs_FFT Ram-Lak": 0.009561797046531862,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.04955737812168426,
+    "dSSIM_vs_W2 m=2": -0.019450531865443606,
+    "PSNRwins_vs_W2 m=2": 20,
+    "dPSNR_vs_W2 m=3": 2.6317868968561696e-07,
+    "dSSIM_vs_W2 m=3": 5.4580799369041697e-08,
+    "PSNRwins_vs_W2 m=3": 20
+   }
+  },
+  "shepp_logan | I0=2e+04": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 30.971550155195672,
+    "PSNR_std": 0.01216969304931674,
+    "SSIM_mean": 0.8158508258423562,
+    "SSIM_std": 0.0007281136348526193,
+    "dPSNR_vs_FFT Ram-Lak": 0.0,
+    "dSSIM_vs_FFT Ram-Lak": 0.0,
+    "PSNRwins_vs_FFT Ram-Lak": 0,
+    "dPSNR_vs_W2 m=2": -0.1833962753849571,
+    "dSSIM_vs_W2 m=2": -0.03758669852127606,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": -0.1748766822785001,
+    "dSSIM_vs_W2 m=3": -0.016520701841987888,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "W2 m=2": {
+    "PSNR_mean": 31.15494643058063,
+    "PSNR_std": 0.013009275315085504,
+    "SSIM_mean": 0.8534375243636321,
+    "SSIM_std": 0.0007098919088524961,
+    "dPSNR_vs_FFT Ram-Lak": 0.1833962753849571,
+    "dSSIM_vs_FFT Ram-Lak": 0.03758669852127606,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.0,
+    "dSSIM_vs_W2 m=2": 0.0,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.008519593106457002,
+    "dSSIM_vs_W2 m=3": 0.021065996679288167,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "L2 m=2": {
+    "PSNR_mean": 31.154946795922378,
+    "PSNR_std": 0.013009275197947128,
+    "SSIM_mean": 0.8534374870003394,
+    "SSIM_std": 0.0007098917686493023,
+    "dPSNR_vs_FFT Ram-Lak": 0.18339664072670808,
+    "dSSIM_vs_FFT Ram-Lak": 0.03758666115798319,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 3.6534175098523745e-07,
+    "dSSIM_vs_W2 m=2": -3.736329286518902e-08,
+    "PSNRwins_vs_W2 m=2": 20,
+    "dPSNR_vs_W2 m=3": 0.008519958448207987,
+    "dSSIM_vs_W2 m=3": 0.0210659593159953,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "W2 m=3": {
+    "PSNR_mean": 31.146426837474174,
+    "PSNR_std": 0.013108034012566785,
+    "SSIM_mean": 0.8323715276843441,
+    "SSIM_std": 0.0007241827417117857,
+    "dPSNR_vs_FFT Ram-Lak": 0.1748766822785001,
+    "dSSIM_vs_FFT Ram-Lak": 0.016520701841987888,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.008519593106457002,
+    "dSSIM_vs_W2 m=2": -0.021065996679288167,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.0,
+    "dSSIM_vs_W2 m=3": 0.0,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "L2 m=3": {
+    "PSNR_mean": 31.146427014591,
+    "PSNR_std": 0.013108031862674103,
+    "SSIM_mean": 0.8323715724651631,
+    "SSIM_std": 0.0007241823145482281,
+    "dPSNR_vs_FFT Ram-Lak": 0.17487685939533257,
+    "dSSIM_vs_FFT Ram-Lak": 0.016520746622806875,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.008519415989624513,
+    "dSSIM_vs_W2 m=2": -0.02106595189846918,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 1.771168324893324e-07,
+    "dSSIM_vs_W2 m=3": 4.4780818986289714e-08,
+    "PSNRwins_vs_W2 m=3": 20
+   }
+  },
+  "concentric_circles | noise-free": {
+   "FFT Ram-Lak": {
+    "PSNR": 30.28512911377222,
+    "SSIM": 0.9236640781391232
+   },
+   "W2 m=2": {
+    "PSNR": 30.24465857041861,
+    "SSIM": 0.9444430073672601
+   },
+   "L2 m=2": {
+    "PSNR": 30.244658965002444,
+    "SSIM": 0.9444430111102243
+   },
+   "W2 m=3": {
+    "PSNR": 30.26366738102991,
+    "SSIM": 0.8960815937315716
+   },
+   "L2 m=3": {
+    "PSNR": 30.26366803301139,
+    "SSIM": 0.8960817909019261
+   }
+  },
+  "concentric_circles | I0=1e+05": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 29.10994268944027,
+    "PSNR_std": 0.011821747277719386,
+    "SSIM_mean": 0.8346244822552231,
+    "SSIM_std": 0.0010862601212451165,
+    "dPSNR_vs_FFT Ram-Lak": 0.0,
+    "dSSIM_vs_FFT Ram-Lak": 0.0,
+    "PSNRwins_vs_FFT Ram-Lak": 0,
+    "dPSNR_vs_W2 m=2": -0.2489511541499791,
+    "dSSIM_vs_W2 m=2": -0.034112159474324485,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": -0.17619095515863564,
+    "dSSIM_vs_W2 m=3": 0.008831438724655315,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "W2 m=2": {
+    "PSNR_mean": 29.358893843590256,
+    "PSNR_std": 0.009022564166193492,
+    "SSIM_mean": 0.8687366417295477,
+    "SSIM_std": 0.0009631030238769595,
+    "dPSNR_vs_FFT Ram-Lak": 0.2489511541499791,
+    "dSSIM_vs_FFT Ram-Lak": 0.034112159474324485,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.0,
+    "dSSIM_vs_W2 m=2": 0.0,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.07276019899134348,
+    "dSSIM_vs_W2 m=3": 0.0429435981989798,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "L2 m=2": {
+    "PSNR_mean": 29.358893939479476,
+    "PSNR_std": 0.009022564361892997,
+    "SSIM_mean": 0.8687366285243066,
+    "SSIM_std": 0.0009631030741284029,
+    "dPSNR_vs_FFT Ram-Lak": 0.24895125003919247,
+    "dSSIM_vs_FFT Ram-Lak": 0.03411214626908334,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 9.588921336955992e-08,
+    "dSSIM_vs_W2 m=2": -1.3205241139457869e-08,
+    "PSNRwins_vs_W2 m=2": 20,
+    "dPSNR_vs_W2 m=3": 0.07276029488055684,
+    "dSSIM_vs_W2 m=3": 0.04294358499373866,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "W2 m=3": {
+    "PSNR_mean": 29.28613364459891,
+    "PSNR_std": 0.009953820634187328,
+    "SSIM_mean": 0.8257930435305679,
+    "SSIM_std": 0.0008454414972191113,
+    "dPSNR_vs_FFT Ram-Lak": 0.17619095515863564,
+    "dSSIM_vs_FFT Ram-Lak": -0.008831438724655315,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.07276019899134348,
+    "dSSIM_vs_W2 m=2": -0.0429435981989798,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.0,
+    "dSSIM_vs_W2 m=3": 0.0,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "L2 m=3": {
+    "PSNR_mean": 29.286134070301024,
+    "PSNR_std": 0.0099538206499318,
+    "SSIM_mean": 0.8257931932769464,
+    "SSIM_std": 0.0008454422014643996,
+    "dPSNR_vs_FFT Ram-Lak": 0.17619138086075187,
+    "dSSIM_vs_FFT Ram-Lak": -0.008831288978276725,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.07275977328922725,
+    "dSSIM_vs_W2 m=2": -0.04294344845260121,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 4.257021162246133e-07,
+    "dSSIM_vs_W2 m=3": 1.4974637859155316e-07,
+    "PSNRwins_vs_W2 m=3": 20
+   }
+  },
+  "concentric_circles | I0=2e+04": {
+   "FFT Ram-Lak": {
+    "PSNR_mean": 26.197549555384825,
+    "PSNR_std": 0.026823067105126042,
+    "SSIM_mean": 0.6760275215574748,
+    "SSIM_std": 0.0011041889740947956,
+    "dPSNR_vs_FFT Ram-Lak": 0.0,
+    "dSSIM_vs_FFT Ram-Lak": 0.0,
+    "PSNRwins_vs_FFT Ram-Lak": 0,
+    "dPSNR_vs_W2 m=2": -0.7415765773999888,
+    "dSSIM_vs_W2 m=2": -0.03950778728265729,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": -0.5021950346106447,
+    "dSSIM_vs_W2 m=3": -0.011563202846263294,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "W2 m=2": {
+    "PSNR_mean": 26.939126132784814,
+    "PSNR_std": 0.023752709821741054,
+    "SSIM_mean": 0.715535308840132,
+    "SSIM_std": 0.0013193305533387638,
+    "dPSNR_vs_FFT Ram-Lak": 0.7415765773999888,
+    "dSSIM_vs_FFT Ram-Lak": 0.03950778728265729,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": 0.0,
+    "dSSIM_vs_W2 m=2": 0.0,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.23938154278934415,
+    "dSSIM_vs_W2 m=3": 0.027944584436394,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "L2 m=2": {
+    "PSNR_mean": 26.939125667910087,
+    "PSNR_std": 0.023752713505300286,
+    "SSIM_mean": 0.7155352808835566,
+    "SSIM_std": 0.0013193298622320951,
+    "dPSNR_vs_FFT Ram-Lak": 0.7415761125252658,
+    "dSSIM_vs_FFT Ram-Lak": 0.039507759326081845,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -4.648747230717731e-07,
+    "dSSIM_vs_W2 m=2": -2.7956575443521814e-08,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.2393810779146211,
+    "dSSIM_vs_W2 m=3": 0.027944556479818555,
+    "PSNRwins_vs_W2 m=3": 20
+   },
+   "W2 m=3": {
+    "PSNR_mean": 26.69974458999547,
+    "PSNR_std": 0.025297845349324197,
+    "SSIM_mean": 0.6875907244037381,
+    "SSIM_std": 0.0011577393527464224,
+    "dPSNR_vs_FFT Ram-Lak": 0.5021950346106447,
+    "dSSIM_vs_FFT Ram-Lak": 0.011563202846263294,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.23938154278934415,
+    "dSSIM_vs_W2 m=2": -0.027944584436394,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 0.0,
+    "dSSIM_vs_W2 m=3": 0.0,
+    "PSNRwins_vs_W2 m=3": 0
+   },
+   "L2 m=3": {
+    "PSNR_mean": 26.699744614276096,
+    "PSNR_std": 0.025297848814101496,
+    "SSIM_mean": 0.687590788191163,
+    "SSIM_std": 0.0011577402462369147,
+    "dPSNR_vs_FFT Ram-Lak": 0.5021950588912741,
+    "dSSIM_vs_FFT Ram-Lak": 0.01156326663368839,
+    "PSNRwins_vs_FFT Ram-Lak": 20,
+    "dPSNR_vs_W2 m=2": -0.23938151850871475,
+    "dSSIM_vs_W2 m=2": -0.0279445206489689,
+    "PSNRwins_vs_W2 m=2": 0,
+    "dPSNR_vs_W2 m=3": 2.4280629418171883e-08,
+    "dSSIM_vs_W2 m=3": 6.378742509749457e-08,
+    "PSNRwins_vs_W2 m=3": 18
+   }
+  }
+ }
+}
