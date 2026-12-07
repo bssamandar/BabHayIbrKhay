@@ -13,7 +13,7 @@ r = json.load(open('results/oqf_freq_response.json'))
 fig, a = plt.subplots(figsize=(6, 3.6), dpi=200)
 a.plot(x, np.ones_like(x), color='#257de0', lw=2, label='Ram-Lak (ideal ramp)')
 a.plot(x, np.sinc(x / 2), color='#888888', lw=1.5, ls='--', label='Shepp-Logan window')
-a.plot(x, np.sinc(x / 2) ** 2, color='#888888', lw=1.5, ls=':', label=r'sinc$^2$ (linear spline, [KHB26])')
+a.plot(x, np.sinc(x / 2) ** 2, color='#888888', lw=1.5, ls=':', label=r'sinc$^2$ (linear spline)')
 for m, c in [(2, '#00b894'), (3, '#f2a600')]:
     f = np.array(r[f'OQF m={m}']['f']); H = np.array(r[f'OQF m={m}']['H']); s = f > 0.01
     a.plot(f[s], H[s] / f[s], color=c, lw=3, alpha=.35)
