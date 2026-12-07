@@ -1,0 +1,38 @@
+shepp_logan edge values of projections: max |R| in outer 5 cells = 0.0 0.0
+shepp_logan | noise-free FFT Ram-Lak 31.8026 0.8785
+shepp_logan | noise-free OQF m=2 31.7752 0.9047
+shepp_logan | noise-free OQF m=2 pad 64+64 31.7952 0.9047
+shepp_logan | noise-free OQF m=2 pad 128+128 31.7977 0.9046
+shepp_logan | noise-free OQF m=2 pad 256+256 31.7985 0.9046
+shepp_logan | noise-free OQF m=3 31.8412 0.8858
+shepp_logan | noise-free OQF m=3 pad 64+64 31.8793 0.897
+shepp_logan | noise-free OQF m=3 pad 128+128 31.8807 0.8975
+shepp_logan | noise-free OQF m=3 pad 256+256 31.8809 0.8976
+shepp_logan | I0=2e4 FFT Ram-Lak 30.9882 0.8168
+shepp_logan | I0=2e4 OQF m=2 31.1655 0.8542
+shepp_logan | I0=2e4 OQF m=2 pad 64+64 31.1821 0.8542
+shepp_logan | I0=2e4 OQF m=2 pad 128+128 31.1841 0.8542
+shepp_logan | I0=2e4 OQF m=2 pad 256+256 31.1848 0.8541
+shepp_logan | I0=2e4 OQF m=3 31.1585 0.8332
+shepp_logan | I0=2e4 OQF m=3 pad 64+64 31.1914 0.8429
+shepp_logan | I0=2e4 OQF m=3 pad 128+128 31.1927 0.8433
+shepp_logan | I0=2e4 OQF m=3 pad 256+256 31.1928 0.8434
+concentric_circles edge values of projections: max |R| in outer 5 cells = 0.0 0.0
+concentric_circles | noise-free FFT Ram-Lak 30.2851 0.9237
+concentric_circles | noise-free OQF m=2 30.2447 0.9444
+concentric_circles | noise-free OQF m=2 pad 64+64 30.2646 0.9443
+concentric_circles | noise-free OQF m=2 pad 128+128 30.2669 0.9443
+concentric_circles | noise-free OQF m=2 pad 256+256 30.2677 0.9443
+concentric_circles | noise-free OQF m=3 30.2637 0.8961
+concentric_circles | noise-free OQF m=3 pad 64+64 30.3567 0.937
+concentric_circles | noise-free OQF m=3 pad 128+128 30.3588 0.9392
+concentric_circles | noise-free OQF m=3 pad 256+256 30.3586 0.9396
+concentric_circles | I0=2e4 FFT Ram-Lak 26.202 0.6762
+concentric_circles | I0=2e4 OQF m=2 26.9396 0.7156
+concentric_circles | I0=2e4 OQF m=2 pad 64+64 26.948 0.7155
+concentric_circles | I0=2e4 OQF m=2 pad 128+128 26.9489 0.7155
+concentric_circles | I0=2e4 OQF m=2 pad 256+256 26.9492 0.7155
+concentric_circles | I0=2e4 OQF m=3 26.6998 0.6872
+concentric_circles | I0=2e4 OQF m=3 pad 64+64 26.742 0.7018
+concentric_circles | I0=2e4 OQF m=3 pad 128+128 26.7431 0.7025
+concentric_circles | I0=2e4 OQF m=3 pad 256+256 26.7431 0.7027
