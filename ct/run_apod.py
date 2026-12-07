@@ -24,7 +24,7 @@ wins = {'FFT Ram-Lak': lambda x: np.ones_like(x), 'FFT Shepp-Logan': lambda x: n
 filters = {k: (lambda w: lambda R: ramp_win(R, w))(w) for k, w in wins.items()}
 resp = {}
 for m in (2, 3):
-    F = oqf_filter_matrix(m, s, M); filters[f'OQF m={m}'] = (lambda F: lambda R: R @ F.T)(F)
+    F = oqf_filter_matrix(m, s, M); filters[f'OQF m={m}'] = oqf_filter_padded(m, s)
     row = F[M // 2]                               # impulse response at centre (spatial kernel * ds)
     P = 4096; Hf = np.abs(np.fft.rfft(np.roll(np.pad(row, (0, P - M)), -(M // 2)))) ; f = np.fft.rfftfreq(P, ds)
     sel = f <= W; resp[f'OQF m={m}'] = dict(f=(f[sel] / W).tolist(), H=(Hf[sel] / W).tolist())

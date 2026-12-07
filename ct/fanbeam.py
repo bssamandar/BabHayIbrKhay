@@ -104,3 +104,15 @@ def fbp_fan(R, s, beta, D, n, filt):
         sp = t / Uf
         img += np.interp(sp, s, Q[k], left=0, right=0) / Uf**2
     return img * (2 * np.pi / len(beta))
+
+
+def oqf_filter_padded(m, s, pad=64):
+    """OQF ramp filter applied to projections extended by `pad` zeros on each side of the detector
+    (moves the boundary corrections of the optimal formula away from the data); returns a callable."""
+    M = len(s); ds = s[1] - s[0]
+    sp = np.concatenate([s[0] - ds * np.arange(pad, 0, -1), s, s[-1] + ds * np.arange(1, pad + 1)])
+    Fp = oqf_filter_matrix(m, sp, len(sp))
+    def filt(R):
+        Rp = np.pad(R, [(0, 0)] * (R.ndim - 1) + [(pad, pad)])
+        return (Rp @ Fp.T)[..., pad:pad + M]
+    return filt

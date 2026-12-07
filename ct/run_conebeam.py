@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from skimage.metrics import structural_similarity as ssim
 from conebeam import *
-from fanbeam import ramlak_fft, oqf_filter_matrix
+from fanbeam import ramlak_fft, oqf_filter_matrix, oqf_filter_padded
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results')
 D, M, V, smax, n = 3.0, 192, 240, 1.2, 128
@@ -11,7 +11,7 @@ t = time.time(); ref = rasterize3(SL3D, n); P0, s, beta = cone_projections(SL3D,
 print('phantom+proj', time.time() - t, flush=True); ds = s[1] - s[0]; sc = 4.0 / P0.max()
 filters = {'FFT Ram-Lak': lambda R: ramlak_fft(R, ds)}
 for m in (2, 3):
-    F = oqf_filter_matrix(m, s, M); filters[f'OQF m={m}'] = (lambda F: lambda R: R @ F.T)(F)
+    filters[f'OQF m={m}'] = oqf_filter_padded(m, s)
 g = (np.arange(n) + 0.5) / n * 2 - 1
 Z, Y, X = np.meshgrid(g, -g, g, indexing='ij'); fov = (X**2 + Y**2 <= 1) & (np.abs(Z) <= 0.9)
 zi = {'z=0': n // 2, 'z=0.25': int(np.argmin(np.abs(g - 0.25))), 'z=-0.6': int(np.argmin(np.abs(g + 0.6)))}

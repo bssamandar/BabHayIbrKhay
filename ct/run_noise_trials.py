@@ -13,7 +13,7 @@ X, Y = np.meshgrid(g, -g); fov = X**2 + Y**2 <= 1
 s = -smax + (np.arange(M) + 0.5) * (2 * smax / M); ds = s[1] - s[0]
 filters = {'FFT Ram-Lak': lambda R: ramlak_fft(R, ds)}
 for m in (2, 3):
-    F = oqf_filter_matrix(m, s, M); filters[f'OQF m={m}'] = (lambda F: (lambda R: R @ F.T))(F)
+    filters[f'OQF m={m}'] = oqf_filter_padded(m, s)
 rng = np.random.default_rng(7)
 res = {}
 for pname, ell in PHANTOMS.items():
